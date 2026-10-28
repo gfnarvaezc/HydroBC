@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "input_root": "input data",
+  "output_root": "../../outputs/portable demo",
+  "inputs": {
+    "toy_values": {"path": "toy_values.json", "kind": "file"}
+  },
+  "outputs": {
+    "plan": "plans/resolved paths.json"
+  }
+}

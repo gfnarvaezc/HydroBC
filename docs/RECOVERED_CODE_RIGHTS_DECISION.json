@@ -1,0 +1,280 @@
+{
+  "date": "2026-10-28",
+  "original_manifest_status": "Historical author-scope snapshot retained unchanged for scientific integrity tests; this decision records subsequent author approval",
+  "author_permission_recorded": true,
+  "private_permission_record_sha256": "dc9cb32ad0e7eb6b12af8423c24866b31bee16ba65d906d43552c0501e01de83",
+  "review_method": "Read all 30 reviewed source files, SHA/AST, embedded copyright/licence/attribution/proprietary markers, private roots and known secret signatures",
+  "files": [
+    {
+      "path": "scripts/frozen_paper/v28/master_figures_v24.py",
+      "sha256": "16f29c34fad27b599b279d81a700dede1ea8101965420189a972cc81a5d2ef69",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/frozen_paper/v28/overrides_v24.py",
+      "sha256": "8cad19b35cac0280146b6c52f255ee3a3c30e9611289cc041297a50674cfd4e2",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/frozen_paper/v24/build_interannual_v24.py",
+      "sha256": "e5d09a0be365155b154b358c8803c497cd06a20672508f8e1e22d849c681146c",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/frozen_paper/v24/master_figures_v24.py",
+      "sha256": "a707ed92cf4f73c9bb5df7b3d679edf1ff095a8ed850e57ad4aaa422f53d3150",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/frozen_paper/v24/overrides_v24.py",
+      "sha256": "3b276aa54db2fcc44184f03d6b546da0698944b53f48c9af632688b43be4e365",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/frozen_paper/v24/qc_v24.py",
+      "sha256": "3dce8a2958c38d80a20d9a5e1ffad65d88760d5f71fe95d69807077edb2d92a2",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/frozen_paper/v24/render_v24.py",
+      "sha256": "918b1422d21bb1f32e65b39ce5233f8b13c86949c5e01eb5436ac7aa7cbd572f",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/B1_final_build_bundle.py",
+      "sha256": "c4a2bdcaf64aedc9cfbb3958d9545cbb4a8f121d419a4959c35b89e534305515",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/B1_final_prepare_pre2006.py",
+      "sha256": "14c6dad7de58795153421b4df3ae0fab60afd9d60f13ceed3b08720768867a77",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/B1_final_summary.py",
+      "sha256": "418c7ce15e5ec270d32cdd0afef98775733fadda966f685332bfb1b8a1b6c169",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_final_apply_scale.py",
+      "sha256": "1caa990197dad65305e3a022275166abcf23d8f337b71e2a5ac8fc4aeaf497ea",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_final_derive_scales.py",
+      "sha256": "9c378dac648e9d1c0f628f4f5d0a608abb064a0c3374dad42ef0de412523f81f",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_final_monthly_oof.py",
+      "sha256": "b90ef4d56f96d1efeca04d349b2f3db040dbff716d1d6603d541280998bfa18c",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_final_prepare_config.py",
+      "sha256": "ef5ac8ad539f245a79ae936be2519bc94a200053d60a121a0a64bf6cae178193",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_final_summary.py",
+      "sha256": "fd3d34ad3547723ae6f21aef76bebf5537e06c0afa574b474424fdb9de618cf0",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/HGTE_temporal_summary.py",
+      "sha256": "530e4841b43e6b7d7c48c7e182af163d63cbce66a8f3473228016dff5008edbe",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/HGTE_train_month.py",
+      "sha256": "5477ec156c313402a92373a953e19f4439633c794e13e5c9262c69c569c4283b",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/MPEM_temporal_apply.py",
+      "sha256": "a3637d58a3995f867648860833cd4b27c284e851e01ced7006796cfc97559446",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/MPEM_temporal_derive_scales.py",
+      "sha256": "781ed2f4e78b800d11a8047db3ad17129b46a18988ae7a7a3ae88c8458548049",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/MPEM_temporal_oof.py",
+      "sha256": "83312502698501a21b19837cbbf126b49c63b7875ed503a3063b720d20b8440d",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/MPEM_temporal_prepare_config.py",
+      "sha256": "0dfae1103e79180ce30a99f62a7ddea13b5a7338569d55ceb54835d9ff063408",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/MPEM_temporal_summary.py",
+      "sha256": "2145dad94d0244cbc6c3de88dd969ca34a17578529bac17cc89212bcbdddf3aa",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/audit_final_monthly_models.py",
+      "sha256": "fc7c6d796f77a4af3cc8c01e60c3d5158ff73e04dab49b5db088b5c106ff159e",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/collect_final_monthly_optuna.py",
+      "sha256": "1a20085bc1ea88215b76183ef28f4b4c72c7defa344cbc03bea7277e8ded2fe0",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/prepare_final_monthly_optuna.py",
+      "sha256": "e0eb52667b086b17ddb4fc06e1a2b8f943ccde5384731f46d62c82d92a713d64",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/prepare_final_monthly_outer.py",
+      "sha256": "e40eaea23d5ee46ff40cd31592a9841348212b3fc138c75219e11fa37555f071",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/revision_B1_prepare.py",
+      "sha256": "075a0f3bc68ed07922741c66ea53ca787e6387f256f452be5ae0b93d63a2210e",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/revision_B1_summary.py",
+      "sha256": "9c34fb3703dee97863c47986cab07584dd8c2e83860641991bd563066ae0a5c1",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/revision_B2_monthly_innercv.py",
+      "sha256": "fecec39b8ea26aaf3a3ac8be11d08cd90d5929bb5d4b4e0106b1fabf35ee96ec",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    },
+    {
+      "path": "scripts/paper_workflows/summarize_final_monthly_outer.py",
+      "sha256": "d90524785b743ac3c7f934f5699da91a879cb9f593a5fef25327da1756f3215c",
+      "developer_permission": "OWNER_ASSERTED_ORIGINAL_AUTHOR_APPROVED",
+      "third_party_embedded_claims_detected": false,
+      "proprietary_or_private_paths_detected": false,
+      "third_party_institutional_ownership": "NOT_INDEPENDENTLY_CERTIFIED",
+      "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
+    }
+  ],
+  "limitation": "Automated absence of contrary notices is not proof against employer or third-party ownership; repository remains private pending explicit institutional/third-party clearance decision"
+}

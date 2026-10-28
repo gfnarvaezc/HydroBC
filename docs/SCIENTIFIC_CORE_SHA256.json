@@ -1,0 +1,97 @@
+{
+  "source": "Original frozen source snapshot; canonical LF Git bytes",
+  "modules": [
+    {
+      "path": "source/hydrobc/__init__.py",
+      "sha256": "f8e19f1f97c1e6dc2f91f970d1e9d9b53c42488ad633c2877aa9746a3af578c8"
+    },
+    {
+      "path": "source/hydrobc/cli.py",
+      "sha256": "5193b995d2b2b6196fc6a8001f0575b22babd8da73653f04d6e2c831df791c4e"
+    },
+    {
+      "path": "source/hydrobc/config.py",
+      "sha256": "0024e89b70bebf7b568666a094eb013bce56a909df69f7d9df1049a5e99f693c"
+    },
+    {
+      "path": "source/hydrobc/dataset.py",
+      "sha256": "d5d2ef2af40ad8d8a19863450414d1c5f458b1180f3b69dca78677a81a9f0470"
+    },
+    {
+      "path": "source/hydrobc/descriptors.py",
+      "sha256": "b100368a7af360002d59b7e64bffe244c4605468fca99b65e10539a5c45b5496"
+    },
+    {
+      "path": "source/hydrobc/evaluation.py",
+      "sha256": "aa2635c542ece352f5042a4c1fc164f3a220e99b8b1b5fe8e2e02609d6bc827a"
+    },
+    {
+      "path": "source/hydrobc/forecast.py",
+      "sha256": "9a5141c36b12f8292756345d2342088f6111697fa11c43d5058a5343181ff7f8"
+    },
+    {
+      "path": "source/hydrobc/global_dataset.py",
+      "sha256": "a337455ec7388522a7bf09ad5ce8d604c04d40fea88dca32661c07a6dca9502a"
+    },
+    {
+      "path": "source/hydrobc/historical.py",
+      "sha256": "3cb321386b71b28e96d8841e1fd94911a5cc4be047f8090509bc4cf5b5b85520"
+    },
+    {
+      "path": "source/hydrobc/landcover.py",
+      "sha256": "9f5e2fc3529a1645c29a65c7c1c4a73de9d90aa7aad16dda563cc2b24fca7f89"
+    },
+    {
+      "path": "source/hydrobc/observation_mapping.py",
+      "sha256": "6178f3fadae5035937c54119734813ea3094cd749c1c124d7a1666e524618ee4"
+    },
+    {
+      "path": "source/hydrobc/observations.py",
+      "sha256": "ed57770a749e6ed6a2c2f6a839ea542f7fd2689881d18e87c00b777b4df1631a"
+    },
+    {
+      "path": "source/hydrobc/regulation.py",
+      "sha256": "0122265979126b4c6a435f3e830504e72a6038248dd4827049f9d0260e0d2948"
+    },
+    {
+      "path": "source/hydrobc/signatures.py",
+      "sha256": "a8ed00f2328561bb2bc98c2b8a29155ddf003fc081865fb9f05363431031e0ec"
+    },
+    {
+      "path": "source/hydrobc/sources/__init__.py",
+      "sha256": "4e4e47efd18490153bb748b1fe16221235a6147fa21480c14cee8fb37fe1f38a"
+    },
+    {
+      "path": "source/hydrobc/sources/hype/__init__.py",
+      "sha256": "b36c834970f5a761c832a8860068fb73ab9dd7685ff62ab02d58a90f8373a903"
+    },
+    {
+      "path": "source/hydrobc/sources/hype/geodata.py",
+      "sha256": "ba1843ba2754d7d857981c523a726cdec126c761a3270b21cab3b914bc97d64a"
+    },
+    {
+      "path": "source/hydrobc/sources/hype/merged_output.py",
+      "sha256": "270cceeaf8d7460635b8a6c7b4102b165d30dd2c0f9a19dfe74aa3052f69e6bf"
+    },
+    {
+      "path": "source/hydrobc/sources/hype/qobs.py",
+      "sha256": "70bac11f9aa4d808789fee3438cad87d805132acffda3dbfcb456963d5f08456"
+    },
+    {
+      "path": "source/hydrobc/sources/hype/time_series.py",
+      "sha256": "650c3c886aeebe806ff7b9aa34e58165f898069ab4dd7b05ce620346a3bdee95"
+    },
+    {
+      "path": "source/hydrobc/splitting.py",
+      "sha256": "5d09a9ae2aaf4448766584a80b2b766b372cef765220932abf3a138701c9fddf"
+    },
+    {
+      "path": "source/hydrobc/topology.py",
+      "sha256": "dfaa39b241cbccbe7b1e2c9b629de4fd25b3f47a4417bcf642a3fda97310b5f6"
+    },
+    {
+      "path": "source/hydrobc/training.py",
+      "sha256": "791427f9fee790847a085b97f61527bd8aeb85b9ebf445de19a937a0fc644938"
+    }
+  ]
+}

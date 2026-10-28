@@ -1,0 +1,1316 @@
+{
+  "status": "PASS",
+  "scope": "All 24 frozen models; all available Ice/Greenland cases at original four Stage1F spatial holdout stations, leads 0\u20136; B1 verification 2006\u20132016",
+  "selection": "Frozen before native prediction; not a claim all newly evaluated cases belonged to the original 48-case Stage1F selection",
+  "models": [
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 1,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 2,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 3,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 4,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 5,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 6,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 7,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 8,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 9,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 10,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 11,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 12,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 756,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 1,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 2,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 3,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 4,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 5,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 6,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 7,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 8,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 9,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 10,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 11,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 12,
+      "model_identity": "PASS",
+      "native_load": "PASS",
+      "status": "PASS",
+      "cases": 308,
+      "distinct_stations": 4,
+      "leads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "predictor_nan_count": 0,
+      "predictor_infinite_count": 0,
+      "nonfinite_reference_output_count": 0,
+      "floor_activations": 0,
+      "feature_count": 44,
+      "ordered_features_validated": true,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    }
+  ],
+  "source_hashes_unchanged": true,
+  "trained": false,
+  "versions": {
+    "hydrobc": "0.16.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "xgboost": "3.2.0",
+    "pyarrow": "25.0.0"
+  },
+  "runtime_caveat": "XGBoost 3.2.0 compatibility, not Freja 3.4.2 runtime reproduction",
+  "global_domain_inference": "Not attempted; bounded complete available four-station regional regression instead",
+  "model_payload_bytes": 1706248028,
+  "distribution_authorized": false
+}

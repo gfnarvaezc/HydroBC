@@ -1,0 +1,7 @@
+# Verified local renderer compatibility snapshot, not a portable native/font lock.
+matplotlib==3.11.1
+geopandas==1.1.4
+shapely==2.1.2
+Pillow==12.3.0
+pyogrio==0.13.0
+pyproj==3.7.2

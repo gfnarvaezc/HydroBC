@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+.ruff_cache/
+.env
+
+logs/
+outputs/
+models/
+predictions/
+evaluation/
+
+*.nc
+*.zarr/
+*.joblib
+*.model
+
+.DS_Store
+
+# Restricted research and private local review material.
+*_PRIVATE.*
+stage1f_cases*.csv
+*.parquet
+*.gpkg
+*.ubj
+*.pkl
+*.tar
+*.tar.gz
+*.zip
+local-release/
+.local/
+
+# Local wheel builds are not release source.
+wheelhouse/
+
+# Local wheel builds are not release source.
+wheelhouse/

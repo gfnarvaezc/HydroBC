@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "input_root": "input data",
+  "output_root": "../../outputs/static synthetic run",
+  "inputs": {
+    "geodata": {"path": "GeoData synthetic.txt", "kind": "file"},
+    "scientific_config": {"path": "static-science.json", "kind": "file"}
+  },
+  "outputs": {
+    "effective_config": "effective.yaml",
+    "static": "static/static_descriptors_synthetic.nc",
+    "qc": "qc/topology_static_qc_synthetic.json"
+  }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "HydroBC: hydrologically stratified seasonal streamflow post-processing"
+message: "Cite the exact archived software release DOI when available; cite the associated scientific article separately."
+type: software
+authors:
+  - family-names: Narvaez-Campo
+    given-names: Gabriel Fernando
+version: 0.16.0
+license: MIT
+repository-code: https://github.com/gfnarvaezc/HydroBC

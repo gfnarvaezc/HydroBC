@@ -1,0 +1,12 @@
+# Python 3.11 compatibility constraints, not the Freja training lockfile.
+# Freja reports XGBoost 3.4.2; this separately tested baseline uses 3.2.0.
+numpy==2.4.6
+pandas==3.0.5
+xarray==2026.9.0
+xgboost==3.2.0
+pyarrow==25.0.0
+scikit-learn==1.9.1
+scipy==1.17.1
+PyYAML==6.0.3
+pytest==9.1.1
+ruff==0.17.2

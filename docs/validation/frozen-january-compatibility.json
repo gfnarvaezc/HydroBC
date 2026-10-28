@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "scope": "January ensemble-mean frozen regression only",
+  "input_hashes_unchanged": true,
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "python": "3.11.15",
+  "platform": "Windows",
+  "versions": {
+    "hydrobc": "0.16.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "xgboost": "3.2.0",
+    "pyarrow": "25.0.0"
+  },
+  "experiment_results": [
+    {
+      "experiment": "FULL_PERIOD",
+      "status": "PASS",
+      "cases": 4,
+      "feature_count": 44,
+      "predictor_nan_count": 0,
+      "floor_activations": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "status": "PASS",
+      "cases": 4,
+      "feature_count": 44,
+      "predictor_nan_count": 0,
+      "floor_activations": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    }
+  ],
+  "runtime_caveat": "XGBoost 3.2.0 compatibility runtime; not Freja 3.4.2 reproduction",
+  "independent_synthetic_ci": {
+    "run_id": 40594445230,
+    "url": "https://github.com/gfnarvaezc/wwhype-hydrocluster-postprocessing/actions/runs/40594445230",
+    "validated_code_commit": "25ce2b11ee1a2526c75657d7723e5c0ea5b227ce",
+    "attempt": 1,
+    "private_data_used": false,
+    "jobs": [
+      {
+        "os": "ubuntu-24.04",
+        "python": "3.11.17",
+        "status": "PASS",
+        "tests_passed": 233,
+        "subtests_passed": 22,
+        "skips": 0,
+        "failures": 0,
+        "symlink_tests_passed": 4,
+        "regular_wheel": true,
+        "pip_check": true,
+        "installed_imports_and_cli_away_from_checkout": true,
+        "native_xgboost_and_parquet": true,
+        "NETCDF4_verified": true,
+        "ruff": true,
+        "netcdf4": "1.7.5.1.post1",
+        "libnetcdf": "4.10.1",
+        "hdf5": "2.2.0",
+        "xgboost": "3.2.0",
+        "pyarrow": "25.0.0",
+        "numpy": "2.4.6",
+        "pandas": "3.0.5",
+        "xarray": "2026.9.0"
+      },
+      {
+        "os": "windows-2025",
+        "python": "3.11.9",
+        "status": "PASS",
+        "tests_passed": 233,
+        "subtests_passed": 22,
+        "skips": 0,
+        "failures": 0,
+        "symlink_tests_passed": 4,
+        "regular_wheel": true,
+        "pip_check": true,
+        "installed_imports_and_cli_away_from_checkout": true,
+        "native_xgboost_and_parquet": true,
+        "NETCDF4_verified": true,
+        "ruff": true,
+        "netcdf4": "1.7.5.1.post1",
+        "libnetcdf": "4.10.1",
+        "hdf5": "2.2.0",
+        "xgboost": "3.2.0",
+        "pyarrow": "25.0.0",
+        "numpy": "2.4.6",
+        "pandas": "3.0.5",
+        "xarray": "2026.9.0"
+      }
+    ]
+  }
+}

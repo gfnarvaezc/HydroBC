@@ -1,0 +1,21 @@
+figure,status,code_version,different_pixels,max_channel_difference_0_255,scientific_inputs,coordinate_source,basemap,rights
+Fig01,SOURCE_ARTWORK_DEPENDENCY,Legacy artwork; generation identity unverified,,,ORIGINAL_ARTWORK,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig02,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig03,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig04,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig05,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig06,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig07,REMAINING_PIXEL_DIFFERENCE,V28 original master/overrides,2,1,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,GeoPandas 0.10.2 pinned historical snapshot,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig08,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig09,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig10,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig11,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+Fig12,PASS_PIXEL_IDENTICAL,V24 original functions,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,GeoPandas 0.10.2 pinned historical snapshot,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS01,SOURCE_ARTWORK_DEPENDENCY,Legacy artwork; generation identity unverified,,,ORIGINAL_ARTWORK,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS02,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS03,REMAINING_PIXEL_DIFFERENCE,V28 original master/overrides,1,1,AUTHENTICATED_ORIGINAL,Original V27 table,GeoPandas 0.10.2 pinned historical snapshot,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS04,REMAINING_PIXEL_DIFFERENCE,V24 original functions,1,1,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,GeoPandas 0.10.2 pinned historical snapshot,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS05,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS06,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS07,PASS_PIXEL_IDENTICAL,V28 original master/overrides,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW
+FigS08,PASS_PIXEL_IDENTICAL,V24 original functions,0,0,AUTHENTICATED_ORIGINAL,Original frozen figure inputs,Not newly changed,PENDING_CODE_DERIVATIVE_ARTWORK_GEOMETRY_REVIEW

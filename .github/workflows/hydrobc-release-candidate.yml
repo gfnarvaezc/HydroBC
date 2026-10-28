@@ -1,0 +1,159 @@
+name: HydroBC synthetic portability — manual code-only validation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  native-inference:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    env:
+      HYDROBC_EXPECT_NETCDF4: '1'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Check out code and invented fixtures only
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          lfs: false
+          submodules: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /source/
+            !/source/hydrobc/training.py.before_*
+            /tests/
+            /examples/portable/
+            /examples/static-synthetic/
+            /pyproject.toml
+            /README.md
+            /LICENSE
+            /NOTICE.md
+            /CITATION.cff
+            /.gitignore
+            /scripts/release_v29/
+            /scripts/frozen_paper/
+            /scripts/paper_workflows/
+            /docs/PAPER_RELEASE_GUIDE.md
+            /docs/RELEASE_VALIDATION.md
+            /docs/RECOVERED_CODE_MANIFEST.json
+            /docs/SCIENTIFIC_CORE_SHA256.json
+            /docs/schemas/private_reference_crosswalks.schema.json
+            /docs/validation/
+            /docs/environment/
+            /environment/portable-python311.txt
+            /environment/freja-reference-versions.txt
+            /.github/workflows/hydrobc-release-candidate.yml
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.11'
+
+      - name: Install regular wheel with explicit synthetic compatibility pins
+        env:
+          NATIVE_STEP: |
+            import os, subprocess, sys
+            from pathlib import Path
+            root = Path(os.environ['GITHUB_WORKSPACE']) / '.venv'
+            subprocess.run([sys.executable, '-m', 'venv', str(root)], check=True)
+            python = root / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
+            # Freja XGBoost 3.4.2 was unavailable for Python 3.11 on the checked index.
+            # This is an explicit synthetic compatibility baseline, never a silent fallback.
+            subprocess.run([str(python), '-m', 'pip', 'install', '--no-cache-dir',
+                            '--disable-pip-version-check', '.[dev,io,ml]',
+                            '-c', 'environment/portable-python311.txt'], check=True)
+            subprocess.run([str(python), '-m', 'pip', 'check'], check=True)
+            subprocess.run([str(python), '-m', 'pip', 'list', '--format=freeze'], check=True)
+            with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as handle:
+                handle.write(f'NATIVE_PYTHON={python}\n')
+        run: python -c "$NATIVE_STEP"
+
+      - name: Verify native libraries and installed CLIs away from checkout
+        env:
+          NATIVE_STEP: |
+            import os, subprocess, tempfile
+            from pathlib import Path
+            python = Path(os.environ['NATIVE_PYTHON'])
+            cwd = tempfile.mkdtemp(prefix='unrelated native ', dir=os.environ['RUNNER_TEMP'])
+            code = '''
+            import os, sys
+            from pathlib import Path
+            import numpy, pandas, xarray, netCDF4, xgboost, pyarrow, sklearn
+            import hydrobc, hydrobc.training, hydrobc.evaluation
+            import hydrobc_portable, hydrobc_portable.frozen_inference
+            assert xgboost.__version__ == '3.2.0'
+            assert pyarrow.__version__ == '25.0.0'
+            assert sklearn.__version__ == '1.9.1'
+            for package in (hydrobc, hydrobc_portable):
+                installed = Path(package.__file__).parent
+                assert installed.is_relative_to(Path(sys.prefix))
+                source = Path(os.environ['GITHUB_WORKSPACE']) / 'source' / package.__name__
+                for module in source.rglob('*.py'):
+                    assert module.read_bytes() == (installed / module.relative_to(source)).read_bytes()
+            print(sys.version)
+            print('numpy', numpy.__version__, 'pandas', pandas.__version__, 'xarray', xarray.__version__)
+            print('xgboost', xgboost.__version__, 'pyarrow', pyarrow.__version__)
+            print('netCDF4', netCDF4.__version__, netCDF4.__netcdf4libversion__, netCDF4.__hdf5libversion__)
+            '''
+            subprocess.run([str(python), '-I', '-c', code], cwd=cwd, check=True)
+            cli = python.parent / ('hydrobc.exe' if os.name == 'nt' else 'hydrobc')
+            subprocess.run([str(cli), '--help'], cwd=cwd, check=True)
+            for module in ('hydrobc_portable', 'hydrobc_portable.build_static',
+                           'hydrobc_portable.frozen_inference', 'hydrobc_portable.model_bundle'):
+                subprocess.run([str(python), '-I', '-m', module, '--help'], cwd=cwd, check=True)
+        run: python -c "$NATIVE_STEP"
+
+      - name: Run all synthetic tests and require actual native evidence
+        env:
+          NATIVE_STEP: |
+            import os, subprocess
+            import xml.etree.ElementTree as ET
+            from pathlib import Path
+            report = Path(os.environ['RUNNER_TEMP']) / 'native-synthetic-tests.xml'
+            result = subprocess.run([os.environ['NATIVE_PYTHON'], '-m', 'pytest', '-vv', '-s',
+                                     '-p', 'no:cacheprovider', f'--junitxml={report}', 'tests/'],
+                                    capture_output=True, text=True)
+            print(result.stdout)
+            print(result.stderr)
+            result.check_returncode()
+            root = ET.parse(report).getroot()
+            cases = root.findall('.//testcase')
+            assert len(cases) == 243, f'Expected 233 preserved + 10 native deployment, found {len(cases)}'
+            for state in ('skipped', 'failure', 'error'):
+                assert not root.findall(f'.//{state}'), f'Found {state} results'
+            native = [c for c in cases if 'test_native_integration' in c.attrib['classname']]
+            assert len(native) == 20
+            assert 'NATIVE_EVIDENCE: xgboost=3.2.0; pyarrow=25.0.0' in result.stdout
+            assert 'NATIVE_REGISTRY_EVIDENCE: 24 synthetic canonical TAR sidecars verified' in result.stdout
+            print('PASS: 243 tests; zero skips/errors/failures; native model and Parquet evidence present')
+        run: python -c "$NATIVE_STEP"
+
+      - name: Check portable code and tests
+        env:
+          NATIVE_STEP: |
+            import os, subprocess
+            python = os.environ['NATIVE_PYTHON']
+            subprocess.run([python, '-m', 'ruff', 'check', 'source/hydrobc_portable', 'tests/', 'scripts/release_v29/build_private_inference_manifest.py',
+                            'scripts/release_v29/inspect_private_schemas.py',
+                            'scripts/release_v29/private_reference_preflight.py',
+                            'scripts/release_v29/export_public_candidate.py'], check=True)
+            subprocess.run([python, '-m', 'ruff', 'format', '--check', 'source/hydrobc_portable',
+                            'tests/portable', 'tests/static_adapter', 'tests/frozen_inference',
+                            'tests/reference_manifest', 'tests/reference_preflight', 'tests/reference_schema',
+                            'scripts/release_v29/build_private_inference_manifest.py',
+                            'scripts/release_v29/inspect_private_schemas.py',
+                            'scripts/release_v29/private_reference_preflight.py',
+                            'scripts/release_v29/export_public_candidate.py'], check=True)
+        run: python -c "$NATIVE_STEP"

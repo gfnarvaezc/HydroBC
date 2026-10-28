@@ -1,0 +1,40 @@
+{
+  "paper_version": "V2.9",
+  "software_version": "0.16.0",
+  "software_repository": "https://github.com/gfnarvaezc/HydroBC",
+  "records": [
+    {
+      "logical_id": "hydrobc-v29-models",
+      "archive": "HydroBC-V29-models.tar.gz",
+      "sha256": "ef1e8c52ab7ee8d79246eb09d4d19c552a36b2c67d06448d0f2197d8f64885e3",
+      "bytes": 676943702,
+      "doi": null,
+      "download_url": null,
+      "availability": "LOCAL_VERIFIED_DRAFT_NOT_PUBLIC",
+      "publication_gate": "Model licence/institutional/provider derivative approval",
+      "private_regression_subsets_included": false
+    },
+    {
+      "logical_id": "hydrobc-v29-paper-reproduction",
+      "archive": "HydroBC-V29-paper-reproduction.tar.gz",
+      "sha256": "fb1d962f6c81a42ed19bc9a429864dbe874ac34771bf065e771b7155e4edf098",
+      "bytes": 406047,
+      "doi": null,
+      "download_url": null,
+      "availability": "LOCAL_VERIFIED_DRAFT_NOT_PUBLIC",
+      "publication_gate": "Scientific tables/artwork/geometry withheld pending permissions; not standalone reproduction",
+      "private_regression_subsets_included": false
+    },
+    {
+      "logical_id": "hydrobc-v29-wwhype-hindcast-pending-smhi",
+      "archive": "HydroBC-V29-wwhype-hindcast-pending-smhi.tar.gz",
+      "sha256": null,
+      "doi": null,
+      "download_url": null,
+      "availability": "LOCAL_SMHI_GATED_BUILD_EXACT_FINAL_IDENTITY_IN_LOCAL_RELEASE_INDEX",
+      "publication_gate": "Written SMHI authorization; third-party/source coverage qualifications",
+      "private_regression_subsets_included": false
+    }
+  ],
+  "acquisition_note": "No Zenodo record/DOI or public data download is created. Final local release index binds all three actual packages and this exact GitHub HEAD. Code refers to exact model/figure drafts without claiming public availability."
+}

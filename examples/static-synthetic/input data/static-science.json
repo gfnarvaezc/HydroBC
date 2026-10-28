@@ -1,0 +1,12 @@
+{
+  "hype": {"terminal_downstream_codes": [-9999]},
+  "paths": {
+    "geodata": {"synthetic": "GeoData synthetic.txt"},
+    "outputs": {"static": "unused static", "qc": "unused qc"}
+  },
+  "qc": {"topology": {"area_relative_tolerance": 1e-12, "slc_sum_tolerance": 1e-6}},
+  "static_descriptors": {
+    "weighted_mean_columns": ["ELEV_MEAN", "SLOPE_MEAN"],
+    "merged_landcover_enabled": false
+  }
+}

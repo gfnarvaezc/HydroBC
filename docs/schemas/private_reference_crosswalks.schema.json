@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:hydrobc:private-reference-crosswalks:1",
+  "description": "Engineering schema only. All instances are private and require original-source review; this file contains no original identifiers, paths or hashes.",
+  "oneOf": [
+    {"$ref": "#/$defs/registry"},
+    {"$ref": "#/$defs/stage1f"}
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "family": {"enum": ["FULL_PERIOD", "PRE2006_B1"]},
+    "features": {"type": "array", "minItems": 44, "maxItems": 44, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "locator": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["path", "sha256", "size_bytes"],
+          "properties": {
+            "path": {"type": "string", "minLength": 1},
+            "sha256": {"$ref": "#/$defs/sha256"},
+            "size_bytes": {"type": "integer", "minimum": 1, "maximum": 268435456}
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["path", "sha256", "member", "member_sha256", "member_size_bytes"],
+          "properties": {
+            "path": {"type": "string", "minLength": 1},
+            "sha256": {"$ref": "#/$defs/sha256"},
+            "member": {"type": "string", "minLength": 1},
+            "member_sha256": {"$ref": "#/$defs/sha256"},
+            "member_size_bytes": {"type": "integer", "minimum": 1, "maximum": 268435456}
+          }
+        }
+      ],
+      "description": "Native relative paths only; traversal, links and member safety are additionally checked by the unchanged production reader. No placeholder may be treated as an original hash."
+    },
+    "model": {
+      "type": "object", "additionalProperties": false,
+      "required": ["experiment", "initialization_month", "selected_trial", "boosting_rounds", "features", "model", "metadata"],
+      "properties": {
+        "experiment": {"$ref": "#/$defs/family"},
+        "initialization_month": {"type": "integer", "minimum": 1, "maximum": 12},
+        "selected_trial": {"type": "integer", "minimum": 0},
+        "boosting_rounds": {"type": "integer", "minimum": 1},
+        "features": {"$ref": "#/$defs/features"},
+        "model": {"$ref": "#/$defs/locator"},
+        "metadata": {"$ref": "#/$defs/locator"}
+      }
+    },
+    "registry": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_registry_sha256", "models"],
+      "properties": {
+        "source_registry_sha256": {"$ref": "#/$defs/sha256"},
+        "models": {"type": "array", "minItems": 24, "maxItems": 24, "uniqueItems": true, "items": {"$ref": "#/$defs/model"}}
+      },
+      "description": "Production preflight additionally requires all two-family/12-month slots, distinct artifact identities and the same canonical metadata TAR. Transcription must be independently reviewed."
+    },
+    "caseKey": {
+      "type": "object", "additionalProperties": false,
+      "required": ["continent", "station_id", "subid", "init_time", "valid_time", "lead"],
+      "properties": {
+        "continent": {"const": "ice-greenland"},
+        "station_id": {"type": "integer"},
+        "subid": {"type": "integer"},
+        "init_time": {"type": "string", "minLength": 10},
+        "valid_time": {"type": "string", "minLength": 10},
+        "lead": {"type": "integer", "minimum": 0, "maximum": 6}
+      },
+      "description": "Actual keys/dates stay private. Original timestamp convention, January selection, date/lead coherence and B1 restrictions need procedural review."
+    },
+    "stage1f": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_stage1f_sha256", "verified_keys"],
+      "properties": {
+        "source_stage1f_sha256": {"$ref": "#/$defs/sha256"},
+        "verified_keys": {
+          "type": "object", "additionalProperties": false,
+          "required": ["FULL_PERIOD", "PRE2006_B1"],
+          "properties": {
+            "FULL_PERIOD": {"type": "array", "minItems": 24, "maxItems": 24, "uniqueItems": true, "items": {"$ref": "#/$defs/caseKey"}},
+            "PRE2006_B1": {"type": "array", "minItems": 24, "maxItems": 24, "uniqueItems": true, "items": {"$ref": "#/$defs/caseKey"}}
+          }
+        }
+      },
+      "description": "Only original Stage 1F verified keys, not Stage 1G or generic January rows. Four lead-0 records are not implied by 24 unique keys. This schema is not an operational private manifest."
+    }
+  }
+}

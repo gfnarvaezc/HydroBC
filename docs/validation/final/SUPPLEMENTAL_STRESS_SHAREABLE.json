@@ -1,0 +1,946 @@
+{
+  "status": "PASS",
+  "scope": "Supplemental original-reference floor/missing-input compatibility; non-spatial-holdout cases, no predictive skill claim",
+  "cases": 1044,
+  "floor_cases": 1044,
+  "predictor_nan_count": 0,
+  "source_unchanged": true,
+  "cohorts": [
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 1,
+      "status": "PASS",
+      "cases": 84,
+      "original_floor_cases": 84,
+      "non_spatial_holdout_cases": 84,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 2,
+      "status": "PASS",
+      "cases": 51,
+      "original_floor_cases": 51,
+      "non_spatial_holdout_cases": 51,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 3,
+      "status": "PASS",
+      "cases": 40,
+      "original_floor_cases": 40,
+      "non_spatial_holdout_cases": 40,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 4,
+      "status": "PASS",
+      "cases": 31,
+      "original_floor_cases": 31,
+      "non_spatial_holdout_cases": 31,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 5,
+      "status": "PASS",
+      "cases": 39,
+      "original_floor_cases": 39,
+      "non_spatial_holdout_cases": 39,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 6,
+      "status": "PASS",
+      "cases": 48,
+      "original_floor_cases": 48,
+      "non_spatial_holdout_cases": 48,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 7,
+      "status": "PASS",
+      "cases": 68,
+      "original_floor_cases": 68,
+      "non_spatial_holdout_cases": 68,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 8,
+      "status": "PASS",
+      "cases": 88,
+      "original_floor_cases": 88,
+      "non_spatial_holdout_cases": 88,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 9,
+      "status": "PASS",
+      "cases": 99,
+      "original_floor_cases": 99,
+      "non_spatial_holdout_cases": 99,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 10,
+      "status": "PASS",
+      "cases": 124,
+      "original_floor_cases": 124,
+      "non_spatial_holdout_cases": 124,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 11,
+      "status": "PASS",
+      "cases": 93,
+      "original_floor_cases": 93,
+      "non_spatial_holdout_cases": 93,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "FULL_PERIOD",
+      "initialization_month": 12,
+      "status": "PASS",
+      "cases": 80,
+      "original_floor_cases": 80,
+      "non_spatial_holdout_cases": 80,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 1,
+      "status": "PASS",
+      "cases": 14,
+      "original_floor_cases": 14,
+      "non_spatial_holdout_cases": 14,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 2,
+      "status": "PASS",
+      "cases": 12,
+      "original_floor_cases": 12,
+      "non_spatial_holdout_cases": 12,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 3,
+      "status": "PASS",
+      "cases": 15,
+      "original_floor_cases": 15,
+      "non_spatial_holdout_cases": 15,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 4,
+      "status": "PASS",
+      "cases": 10,
+      "original_floor_cases": 10,
+      "non_spatial_holdout_cases": 10,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 5,
+      "status": "PASS",
+      "cases": 10,
+      "original_floor_cases": 10,
+      "non_spatial_holdout_cases": 10,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 6,
+      "status": "PASS",
+      "cases": 14,
+      "original_floor_cases": 14,
+      "non_spatial_holdout_cases": 14,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 7,
+      "status": "PASS",
+      "cases": 23,
+      "original_floor_cases": 23,
+      "non_spatial_holdout_cases": 23,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 8,
+      "status": "PASS",
+      "cases": 19,
+      "original_floor_cases": 19,
+      "non_spatial_holdout_cases": 19,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 9,
+      "status": "PASS",
+      "cases": 27,
+      "original_floor_cases": 27,
+      "non_spatial_holdout_cases": 27,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 10,
+      "status": "PASS",
+      "cases": 17,
+      "original_floor_cases": 17,
+      "non_spatial_holdout_cases": 17,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 11,
+      "status": "PASS",
+      "cases": 17,
+      "original_floor_cases": 17,
+      "non_spatial_holdout_cases": 17,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    },
+    {
+      "experiment": "PRE2006_B1",
+      "initialization_month": 12,
+      "status": "PASS",
+      "cases": 21,
+      "original_floor_cases": 21,
+      "non_spatial_holdout_cases": 21,
+      "predictor_nan_count": 0,
+      "comparisons": {
+        "xgb_model_output": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_unfloored_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "qbc_specific_mmday": {
+          "exact": true,
+          "within_tolerance": true,
+          "max_absolute_error": 0.0,
+          "max_relative_error": 0.0,
+          "relative_error_defined": true,
+          "zero_reference_disagreements": 0
+        },
+        "prediction_floor_applied": {
+          "exact": true,
+          "within_tolerance": true
+        }
+      }
+    }
+  ]
+}
