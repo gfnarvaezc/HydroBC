@@ -270,6 +270,60 @@
       "source_provenance": "PRESERVATION_HASH_VERIFIED_SOURCE_ARCHIVE",
       "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
       "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_v2_apply.py",
+      "original_sha256": "21c1c0dc983ea8b9d0884d5194029d859286f98f8258e9ee8130626f0df87752",
+      "candidate_sha256": "70e305c37c90b0742258b7a0dc13f223c07400429307a46d6467c302b4dff66c",
+      "change": "ROOT_PATH_ONLY",
+      "source_provenance": "PRESERVATION_VERIFIED_SOURCE_ARCHIVE_20261210",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_v2_prepare_config.py",
+      "original_sha256": "09b25324224ec7a34b8e1a8899a887832992f92b9282bb06da967631f69d052f",
+      "candidate_sha256": "223fc9291edaa2baa0c1a93cb622772d64a861e1c572b6ad151cf8c057a9642a",
+      "change": "ROOT_PATH_ONLY",
+      "source_provenance": "PRESERVATION_VERIFIED_SOURCE_ARCHIVE_20261210",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/paper_workflows/C1b_v2_summary.py",
+      "original_sha256": "9c6839c0e09fc27f8691839bc0ffca2d420dfbb9c0521229ece556c206238c8b",
+      "candidate_sha256": "f9da2d148faba2d9193413643aa938736c6bf1f0c9e8072f3fc8f87195425bf1",
+      "change": "ROOT_PATH_ONLY",
+      "source_provenance": "PRESERVATION_VERIFIED_SOURCE_ARCHIVE_20261210",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/paper_workflows/make_paper_figures_ml_mpem.py",
+      "original_sha256": "b15cc777a77453237f64c64a84ce0854bee7147f69ca9823df338af9e0600a4d",
+      "candidate_sha256": "b15cc777a77453237f64c64a84ce0854bee7147f69ca9823df338af9e0600a4d",
+      "change": "BYTE_IDENTICAL",
+      "source_provenance": "PRESERVATION_VERIFIED_SOURCE_ARCHIVE_20261210",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/frozen_paper/v28/recover_spatial_metadata_v28.py",
+      "original_sha256": "d3a6303ea47f0e3436e4ed763b0a46f4778f58bf7843f403b74598bd7f9fa540",
+      "candidate_sha256": "d3a6303ea47f0e3436e4ed763b0a46f4778f58bf7843f403b74598bd7f9fa540",
+      "change": "BYTE_IDENTICAL",
+      "source_provenance": "PRESERVATION_VERIFIED_SOURCE_ARCHIVE_20261210",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/frozen_paper/v28/qc_spatial_v28.py",
+      "original_sha256": "c966b95d675c47ea42e42e85d6f306aa578b368b5f42695fac720ef4f78f472c",
+      "candidate_sha256": "c966b95d675c47ea42e42e85d6f306aa578b368b5f42695fac720ef4f78f472c",
+      "change": "BYTE_IDENTICAL",
+      "source_provenance": "PRESERVATION_VERIFIED_SOURCE_ARCHIVE_20261210",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
     }
   ]
 }

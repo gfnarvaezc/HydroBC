@@ -3,11 +3,12 @@
   "scientific_datasets": false,
   "real_model_weights": false,
   "private_regression_subsets": false,
-  "source_authority": "94-file verified history-free export plus reviewed portable deployment adapter",
-  "recovered_original_scripts": 30,
+  "source_authority": "94-file verified history-free export plus reviewed portable deployment adapter; six recovered procedures added 2026-12-10, byte/AST verified",
+  "recovered_original_scripts": 36,
   "owner_publication_preparation_authorized": true,
   "institutional_third_party_ownership_independently_certified": false,
   "publication_repository": "https://github.com/gfnarvaezc/HydroBC",
   "visibility": "PRIVATE_PENDING_CODE_RIGHTS_GATE",
-  "automatic_workflow_triggers": false
+  "automatic_workflow_triggers": false,
+  "new_recovered_code_publication_review_pending": true
 }

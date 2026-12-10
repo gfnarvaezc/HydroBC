@@ -71,9 +71,9 @@ full CI rerun is claimed for this clean-history preparation.
 
 ## Paper workflows and citation
 
-`scripts/paper_workflows` preserves 23 final/optional/reference procedures;
-`scripts/frozen_paper` preserves seven plotting helpers. The prior 94-file export
-is their authority. Only reviewed path roots were relocated; scientific ASTs and
+`scripts/paper_workflows` preserves 27 final/optional/reference procedures;
+`scripts/frozen_paper` preserves nine plotting and QC helpers. The prior 94-file export and the checksum-verified December recovery
+are their authorities. Only reviewed path roots were relocated; scientific ASTs and
 legacy selections are preserved. Set `HYDROBC_HOME` and `HYDROBC_WORKSPACE` to
 authorized local roots for legacy workflows. These scripts may train, overwrite
 outputs or evaluate restricted data: inspect them first; they are not demo commands.
@@ -83,4 +83,17 @@ retains its historical pending-author labels; the later owner permission and
 code-rights review are recorded separately in `docs/RECOVERED_CODE_RIGHTS_DECISION.json`.
 
 Use CITATION.cff for software 0.16.0; cite the paper separately. No software or
-data DOI is invented. Model, figure and SMHI-pending dataset records remain separate.
+data DOI is invented. A single versioned Zenodo record is planned for code, models, shareable paper
+resources and one authorized catchment demonstration; per-file rights remain
+separate. No DOI has been issued.
+
+## Final scientific source recovery — 2026-12-10
+
+The spatial MPEM implementation is `C1b_v2_apply.py`, not the earlier
+`C1b_final_apply_scale.py`. Use the V2 configuration and summary with the
+original OOF lead-factor procedure. The original LOYO table producer is
+`make_paper_figures_ml_mpem.py::fig_s4_anomaly`; final Figure 4 reads its
+`anomaly_LOYO_ubRMSE_by_group.parquet`. V28 coordinate recovery and QC are
+included alongside the frozen renderers. See `docs/FINAL_WORKFLOW_MAP.md`.
+The six new files retain original source/AST hashes; public rights review
+and complete clean-room execution remain pending.

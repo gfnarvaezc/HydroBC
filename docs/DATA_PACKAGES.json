@@ -36,5 +36,18 @@
       "private_regression_subsets_included": false
     }
   ],
-  "acquisition_note": "No Zenodo record/DOI or public data download is created. Final local release index binds all three actual packages and this exact GitHub HEAD. Code refers to exact model/figure drafts without claiming public availability."
+  "acquisition_note": "Existing archive identities above are historical local draft packages, not public records. Consolidate only shareable assets into one planned Zenodo version record; DOI and download URL remain unissued.",
+  "planned_archival_record": {
+    "title": "HydroBC 0.16.0: software and reproducibility resources",
+    "doi": null,
+    "status": "PLANNED_NOT_DEPOSITED",
+    "contents": [
+      "Frozen code snapshot",
+      "24 trained XGBoost models and metadata",
+      "Shareable paper reproduction resources",
+      "One authorized WW-HYPE catchment demonstration dataset",
+      "README, per-resource rights and SHA-256 manifest"
+    ],
+    "rights_note": "Owner reports authorization for one catchment on 2026-12-10; exact files and scope must be matched to the authorization before deposit. Full global hindcasts and Qobs remain excluded. Review weights and derived resources separately."
+  }
 }

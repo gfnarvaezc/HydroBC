@@ -51,7 +51,7 @@ are unchanged.
 
 `scripts/paper_workflows` contains monthly preparation, selection collection,
 bundle assembly and evaluation procedures. `B1_final_*` preserves the final B1
-experiment; `MPEM_temporal_*` and `C1b_final_*` are optional calibration work.
+experiment; `MPEM_temporal_*` and `C1b_final_*` together with `C1b_v2_*` document calibration work. The final spatial MPEM uses `C1b_v2_apply.py`; the earlier apply script is not the final result.
 HGTE and older `revision_*` procedures are provenance/reference extensions,
 not changes to the accepted core model or recommended default workflows.
 
@@ -74,9 +74,7 @@ workflow and interannual inputs. Matching figure numbers do not prove identical
 scientific versions. Final V27 source mapping remains unresolved.
 
 The manuscript has Fig01–Fig12 and FigS01–FigS08. Fig01/FigS01 require prior
-artwork and are not independently regenerable. Earlier documented 18/20
-pixel-identical rerendering used frozen processed inputs on Freja; it is not a
-new portable rendering claim. Original plotters take `--root`, `--run`, `--out`
+artwork and are not independently regenerable. Historical rerendering used frozen processed inputs; later local strict validation recorded 15 pixel-identical and three near-identical independently rendered figures, with two artwork dependencies. This is not a new portable rendering claim. Original plotters take `--root`, `--run`, `--out`
 and `--assets` as applicable. They retain original write behavior: use fresh
 isolated destinations and inspect rendering QC. Their processed tables,
 geometry, basemap and artwork dependencies are excluded from the export.
@@ -95,3 +93,6 @@ checks, eight recovery-member hashes and all 24 model/sidecar/trial identities,
 then executed only the eight original January lead-0 cases. The sanitized
 aggregate result is under `docs/validation/`. Private controls, case keys, model
 hashes and feature vectors are never exported.
+
+See `FINAL_WORKFLOW_MAP.md` for the December source recovery and manuscript
+figure-number crosswalk.

@@ -1,16 +1,19 @@
 # Code and data availability
 
-HydroBC 0.16.0 is prepared in a new clean-history GitHub candidate at
-https://github.com/gfnarvaezc/HydroBC. It is initially private pending final
-institutional/third-party code-rights clearance. The original research repository
-and its history remain private. Software MIT does not apply automatically to data
-or trained weights. Owner author approval for original code/models is recorded.
+HydroBC 0.16.0 is maintained in the private clean-history repository
+https://github.com/gfnarvaezc/HydroBC, pending public-release approval.
+The original research repository remains private. The source includes the
+recovered final spatial MPEM and LOYO procedures and V28 recovery/QC tools.
 
-The 24 trained models, paper reproduction resources and SMHI-dependent hindcasts
-are separate locally verified deposit drafts. No Zenodo records or DOIs are
-created. Check docs/DATA_PACKAGES.json for final archive identities and gates.
-SMHI-dependent assets remain unpublished until written authorization. Raw Qobs,
-true observational targets/residuals and 48 station-keyed working subsets are
-withheld. Publicly distributing correction models differs from distributing
-observed-reference metric inputs. Figure fidelity is explicitly 15 exact / three
-tiny strict differences / two artwork dependencies, not full regeneration.
+One versioned Zenodo deposit is planned for a frozen software snapshot,
+24 fitted XGBoost models and associated schemas/metadata, authorized derived
+paper resources, and one WW-HYPE catchment demonstration. The owner reports
+SMHI authorization for a one-catchment example. The exact allowed inputs,
+model and derived-resource rights must be checked before depositing. No DOI
+has been issued. Global hindcasts, raw Qobs, true observational targets and
+residuals, and private station-keyed subsets remain excluded. Full global
+training and verification require separately authorized source data.
+
+See docs/DATA_PACKAGES.json and docs/FINAL_WORKFLOW_MAP.md. Historical
+validation evidence does not establish a full independent raw-data-to-paper
+rerun. The MIT software licence does not automatically cover data or weights.
