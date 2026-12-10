@@ -1,28 +1,27 @@
 # Rights and availability notice
 
-The repository declares the MIT software license in LICENSE. This covers
-software to the extent the licensor owns the necessary rights; it does not
-clear third-party software, scientific data or derived resources. Dependencies
-retain their own licenses. Preservation, possession and hashes confer no
-additional redistribution rights.
+HydroBC source code is licensed under MIT (see LICENSE). On 2026-12-10 the
+copyright holder confirmed ownership of the code, absence of institutional
+publication restrictions, and authorization to distribute the software under
+the existing MIT license, including all 38 recovered scientific procedures.
+See docs/RECOVERED_CODE_RIGHTS_DECISION.json. This records the owner's
+declaration rather than an independent legal certification.
 
-The private candidate's file-level release manifest distinguishes:
+The historical recovery manifest preserves its original review labels for
+provenance and regression checks. The subsequent rights decision supersedes
+those labels for the owner's code. Dependencies retain their own licenses.
 
-- **CLEARED**: repository software under its existing MIT declaration and new
-  synthetic engineering materials; final publication approval is still required.
-- **PENDING_REVIEW**: recovered experiment/plotting code with verified preservation
-  provenance but author/license scope awaiting confirmation.
-- **RESTRICTED**: observations, hindcasts, real weights, station-level prediction/
-  evaluation tables, unreviewed geometry and frozen artwork; excluded from export.
+The software license does not extend automatically to trained weights,
+WW-HYPE outputs, observations, derived evaluation resources, geometry or
+artwork. Global hindcasts, raw observations, private prediction subsets,
+real weights and unreviewed research assets are excluded from this repository.
+The planned separate archival distribution of approved scientific resources
+requires applicable permissions. No Zenodo DOI has yet been issued.
 
-The public software supplies a synthetic example. Research data and models
-require separate provider permission and an approved distribution mechanism.
-Do not promise public data/model DOIs before that permission exists. A software
-DOI must identify the final reviewed code snapshot, separately from any approved
-dataset record. No DOI is reserved or published by this work.
+GitHub Actions runs 48531815486 and 48532634735 passed the synthetic
+cross-platform workflow on scientific commit
+704bf1655aeb657f5b9bfa082e60531f77b0cd96. This is code-only validation;
+independent full-data retraining and complete manuscript reproduction
+remain outside that evidence.
 
-Fig01/FigS01 artwork is excluded. Its reuse needs an explicit source-license
-decision. Basemap and catchment geometries require separate provenance,
-attribution and redistribution review.
-
-Owner permission to prepare original recovered code for publication was recorded on 28 October 2026. No embedded third-party licence/proprietary notice was detected in the reviewed 30 sources. Institutional/third-party ownership is not independently certified; this is a private candidate until that gate closes. Software MIT does not license weights, WW-HYPE outputs, observations or figure derivatives.
+Repository visibility is controlled by its owner on GitHub.

@@ -276,7 +276,7 @@
       "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
     }
   ],
-  "limitation": "Automated absence of contrary notices is not proof against employer or third-party ownership; repository remains private pending explicit institutional/third-party clearance decision",
+  "limitation": "Owner confirmed title, absence of institutional publication restrictions and MIT distribution authorization on 2026-12-10. This is the owner's declaration, not independent legal certification; dependencies retain their licenses and data/model rights remain separate.",
   "owner_confirmation_20261210": {
     "date": "2026-12-10",
     "scope": "HydroBC source code, including recovered scientific workflows in the validated snapshot",
@@ -287,7 +287,56 @@
     "evidence": "Direct owner confirmation in publication-preparation conversation, 2026-12-10",
     "independently_certified": false,
     "existing_repository_license": "MIT",
-    "explicit_confirmation_to_publish_under_existing_mit": "PENDING",
-    "data_and_model_rights_separate": true
+    "explicit_confirmation_to_publish_under_existing_mit": "CONFIRMED",
+    "data_and_model_rights_separate": true,
+    "mit_authorization_date": "2026-12-10",
+    "applies_to_all_38_recovered_sources": true
+  },
+  "december_review": {
+    "date": "2026-12-10",
+    "scope": "Eight additional recovered scripts",
+    "review_method": "Source provenance and candidate hashes recorded in RECOVERED_CODE_MANIFEST.json; technical inspection for common secret patterns and explicit private paths; original scientific algorithms retained.",
+    "files": [
+      {
+        "path": "scripts/paper_workflows/C1b_v2_apply.py",
+        "sha256": "70e305c37c90b0742258b7a0dc13f223c07400429307a46d6467c302b4dff66c",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      },
+      {
+        "path": "scripts/paper_workflows/C1b_v2_prepare_config.py",
+        "sha256": "223fc9291edaa2baa0c1a93cb622772d64a861e1c572b6ad151cf8c057a9642a",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      },
+      {
+        "path": "scripts/paper_workflows/C1b_v2_summary.py",
+        "sha256": "f9da2d148faba2d9193413643aa938736c6bf1f0c9e8072f3fc8f87195425bf1",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      },
+      {
+        "path": "scripts/paper_workflows/make_paper_figures_ml_mpem.py",
+        "sha256": "b15cc777a77453237f64c64a84ce0854bee7147f69ca9823df338af9e0600a4d",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      },
+      {
+        "path": "scripts/frozen_paper/v28/recover_spatial_metadata_v28.py",
+        "sha256": "d3a6303ea47f0e3436e4ed763b0a46f4778f58bf7843f403b74598bd7f9fa540",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      },
+      {
+        "path": "scripts/frozen_paper/v28/qc_spatial_v28.py",
+        "sha256": "c966b95d675c47ea42e42e85d6f306aa578b368b5f42695fac720ef4f78f472c",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      },
+      {
+        "path": "scripts/paper_workflows/build_hydrocluster_split.py",
+        "sha256": "6886d6e3566a71ec95125932cc99de667ada740d1f810f154ce56e7f9139a8d8",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      },
+      {
+        "path": "scripts/frozen_paper/v28/make_final_figure01_hydroclusters_v3.py",
+        "sha256": "2e7d1c052615b53040720f98cf96b11a0a771855ca9d97f270732928b3800490",
+        "release_decision": "OWNER_AUTHORIZED_MIT_CODE_ONLY"
+      }
+    ]
   }
 }
