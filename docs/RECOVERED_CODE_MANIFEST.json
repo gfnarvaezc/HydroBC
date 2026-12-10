@@ -324,6 +324,24 @@
       "source_provenance": "PRESERVATION_VERIFIED_SOURCE_ARCHIVE_20261210",
       "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
       "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/paper_workflows/build_hydrocluster_split.py",
+      "original_sha256": "226f09edc44fec6c6899418b3fcffea644e06614b66c9aa16407170af552978d",
+      "candidate_sha256": "6886d6e3566a71ec95125932cc99de667ada740d1f810f154ce56e7f9139a8d8",
+      "change": "PATH_ROOT_ONLY",
+      "source_provenance": "FROZEN_TRAINED_MODEL_SNAPSHOT_GIT_BLOB_2c241dcec15e124857553ed3477a4416517e1694",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
+    },
+    {
+      "path": "scripts/frozen_paper/v28/make_final_figure01_hydroclusters_v3.py",
+      "original_sha256": "2b430376a9dc00d3f3501a1889af43543467e8c900a68ea89ad3399a2f0a9a94",
+      "candidate_sha256": "2e7d1c052615b53040720f98cf96b11a0a771855ca9d97f270732928b3800490",
+      "change": "PATH_ROOT_ONLY",
+      "source_provenance": "FROZEN_TRAINED_MODEL_SNAPSHOT_GIT_BLOB_849270128ea50b8c2b05bef93142a05d3e9f3739",
+      "rights": "PENDING_AUTHOR_SCOPE_REVIEW",
+      "nonpath_ast_identity_verified": true
     }
   ]
 }

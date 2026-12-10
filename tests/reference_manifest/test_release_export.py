@@ -20,7 +20,7 @@ def test_export_has_no_history_private_data_or_real_weights(tmp_path):
     result = exporter.export(ROOT, destination)
     assert not result["publication_approved"]
     assert not result["inherited_git_history"]
-    assert result["pending_code_files"] == 36
+    assert result["pending_code_files"] == 38
     names = [p.relative_to(destination).as_posix() for p in destination.rglob("*") if p.is_file()]
     assert not any(
         name.startswith((".git/", "provenance/", "derived_data/", "figures/")) for name in names
@@ -62,7 +62,7 @@ def test_all_recovered_sources_match_reviewed_code_manifest():
     import ast
 
     manifest = json.loads((ROOT / "docs/RECOVERED_CODE_MANIFEST.json").read_text())
-    assert len(manifest["source_files"]) == 36
+    assert len(manifest["source_files"]) == 38
     for record in manifest["source_files"]:
         raw = (ROOT / record["path"]).read_bytes().replace(b"\r\n", b"\n")
         assert hashlib.sha256(raw).hexdigest() == record["candidate_sha256"]
