@@ -96,3 +96,7 @@ hashes and feature vectors are never exported.
 
 See `FINAL_WORKFLOW_MAP.md` for the December source recovery and manuscript
 figure-number crosswalk.
+
+The original clustering and split procedure is `scripts/paper_workflows/build_hydrocluster_split.py`.
+Its display-label mapping is produced separately by `scripts/frozen_paper/v28/make_final_figure01_hydroclusters_v3.py`.
+See the final workflow map for recorded parameter values and remaining checks.

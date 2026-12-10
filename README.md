@@ -71,8 +71,8 @@ full CI rerun is claimed for this clean-history preparation.
 
 ## Paper workflows and citation
 
-`scripts/paper_workflows` preserves 27 final/optional/reference procedures;
-`scripts/frozen_paper` preserves nine plotting and QC helpers. The prior 94-file export and the checksum-verified December recovery
+`scripts/paper_workflows` preserves 28 final/optional/reference procedures;
+`scripts/frozen_paper` preserves ten plotting and QC helpers. The prior 94-file export and the checksum-verified December recovery
 are their authorities. Only reviewed path roots were relocated; scientific ASTs and
 legacy selections are preserved. Set `HYDROBC_HOME` and `HYDROBC_WORKSPACE` to
 authorized local roots for legacy workflows. These scripts may train, overwrite
@@ -97,3 +97,16 @@ original OOF lead-factor procedure. The original LOYO table producer is
 included alongside the frozen renderers. See `docs/FINAL_WORKFLOW_MAP.md`.
 The six new files retain original source/AST hashes; public rights review
 and complete clean-room execution remain pending.
+
+## Hydrological regionalization source
+
+`source/hydrobc/signatures.py` and the `build-historical` command compute
+simulated signatures. `scripts/paper_workflows/build_hydrocluster_split.py`
+preserves the original median imputation, standardization, KMeans selection
+and 80/20 plus five-fold assignment workflow. Figure 1's presentation-only
+cluster relabeling is in `scripts/frozen_paper/v28/make_final_figure01_hydroclusters_v3.py`.
+Set `HYDROBC_HOME` to an isolated local workspace with the original relative
+layout, and `HYDROBC_SHAPE_ROOT` to authorized geometries for the figure script.
+These original workflows write outputs and require authorized inputs; do not
+regenerate assignments in the archived training dataset. They are not yet
+independently rerun with the original data. See docs/FINAL_WORKFLOW_MAP.md.

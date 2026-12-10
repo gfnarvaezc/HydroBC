@@ -38,3 +38,24 @@ The final deposit requires the original model bytes, frozen configs, MPEM factor
 processed tables/geometry where authorized, and one approved catchment fixture.
 Use isolated output paths; historical scripts can overwrite outputs and train.
 No automatic publication or rerun is authorized by this document.
+
+## Regionalization source recovery
+
+The frozen model-source snapshot contains `build_hydrocluster_split.py` (original
+Git blob 2c241dcec15e124857553ed3477a4416517e1694), now in `scripts/paper_workflows/`.
+It computes KMeans on the 15 simulated signatures after median imputation and
+StandardScaler, selects k=15..25 by silhouette (sample up to 5,000; seed 42), uses
+n_init=20 and max_iter=500, then assigns an approximately 20% within-cluster
+outer test and five development folds. Archived split metadata records 11,364
+stations, selected k=15, silhouette 0.15907737767801 and global test fraction
+0.20001759943681802. This is historical metadata, not a new experiment.
+The original V3 Figure 1 producer (Git blob 849270128ea50b8c2b05bef93142a05d3e9f3739)
+is included separately; it derives display labels without refitting KMeans.
+Its geometry root is configured by `HYDROBC_SHAPE_ROOT`. Both scripts use
+`HYDROBC_HOME` for their original relative workspace layout. Reverse substitution
+of only the path expressions reproduces the retrieved source text exactly.
+No observed discharge, station assignment table or geometry was copied.
+Original data, ordering, environment and frozen mapping must be checked before
+claiming identical cluster/split or Figure 1 regeneration. Figure S1 upstream
+source remains unresolved. Rights clearance remains required for eight December
+recovered scripts in addition to the earlier recorded approval scope.
