@@ -1,6 +1,6 @@
 # Final paper workflow map — December 10, 2026
 
-Private publication candidate. No model formulas, existing scientific core,
+Public software repository. No model formulas, existing scientific core,
 trained weights, fold assignments, parameters or selected trials changed.
 
 | Stage | Authoritative source |
@@ -26,9 +26,8 @@ Their candidate hashes and original hashes are recorded in RECOVERED_CODE_MANIFE
 Three C1b_v2 scripts differ only in ROOT path expression; the other three are
 byte-identical. All six were checked for syntax and source/AST agreement in the
 December recovery; synthetic spatial MPEM and LOYO tests passed. No original
-research inputs were available for new end-to-end execution. New code rights
-review remains pending before public visibility. The October rights decision
-applies to the original 30 recovered procedures, not automatically to the new six.
+research inputs were available for new end-to-end execution. The October rights decision is superseded for the owner's code by the explicit
+MIT authorization of 2026-12-10 covering all 38 recovered procedures.
 
 Historical evidence: 24 models matched 13,812 archived holdout/floor predictions;
 15 independently rendered figures were pixel-identical, three near-identical,
@@ -57,5 +56,5 @@ of only the path expressions reproduces the retrieved source text exactly.
 No observed discharge, station assignment table or geometry was copied.
 Original data, ordering, environment and frozen mapping must be checked before
 claiming identical cluster/split or Figure 1 regeneration. Figure S1 upstream
-source remains unresolved. Rights clearance remains required for eight December
-recovered scripts in addition to the earlier recorded approval scope.
+source remains unresolved. Owner MIT authorization covers the eight December recovered scripts; research
+input and derivative rights remain separate.

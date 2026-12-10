@@ -3,8 +3,9 @@
 HydroBC provides hydrological descriptors and seasonal streamflow post-processing.
 This clean repository has one new root history. It contains software, developer-
 authorized paper workflows and synthetic examples; no research datasets or weights.
-MIT covers rights-cleared original software only. Institutional/third-party code
-rights remain a final public-visibility gate; this candidate is initially private.
+The repository is public. The copyright holder authorized MIT distribution of
+the original software and recovered scientific procedures on 2026-12-10.
+Dependencies retain their licenses; model and data rights remain separate.
 
 ## Install (Python 3.11, Windows or Linux)
 
@@ -29,7 +30,7 @@ Never disable institutional application controls to install or run native librar
 
 ## Models, data and scientific scope
 
-The 24 original JSON models are a separate permission-gated deposit candidate:
+The 24 original JSON models are planned for the combined Zenodo deposit:
 12 FULL_PERIOD and 12 PRE2006_B1, one per initialization month. Acquisition links
 and DOIs are **not yet issued**. See `docs/DATA_PACKAGES.json` for exact draft
 package identities/status when finalized, and `docs/MODEL_FEATURE_CONTRACT.json`
@@ -63,11 +64,10 @@ pixels and FigS03/FigS04 by one, each channel at most 1/255. Fig01/FigS01 remain
 source-artwork dependencies. Final V27 source identity is unresolved; its original
 coordinate input is authenticated. See the 20-row status under docs/validation/final.
 
-Accepted code-only CI: 233 tests plus 22 subtests per OS on Ubuntu/Windows, zero
-skips. Ten subsequent native deployment checks passed locally. The retained
+Accepted code-only CI on 2026-12-10: 243 tests per OS on Ubuntu/Windows, zero
+failures or skips (runs 48531815486 and 48532634735, scientific commit 704bf165). The retained
 CI is manual-only, SHA-pinned, read-only and synthetic-only, with no caches,
-uploads, private data, custom secrets or automatic publishing. No unnecessary
-full CI rerun is claimed for this clean-history preparation.
+uploads, private data, custom secrets or automatic publishing. Subsequent rights and publication-status changes are documentary only.
 
 ## Paper workflows and citation
 
@@ -95,8 +95,8 @@ original OOF lead-factor procedure. The original LOYO table producer is
 `make_paper_figures_ml_mpem.py::fig_s4_anomaly`; final Figure 4 reads its
 `anomaly_LOYO_ubRMSE_by_group.parquet`. V28 coordinate recovery and QC are
 included alongside the frozen renderers. See `docs/FINAL_WORKFLOW_MAP.md`.
-The six new files retain original source/AST hashes; public rights review
-and complete clean-room execution remain pending.
+The six new files retain original source/AST provenance. Owner MIT authorization
+is recorded; complete clean-room execution remains pending.
 
 ## Hydrological regionalization source
 

@@ -1,7 +1,7 @@
 # Code and data availability
 
-HydroBC 0.16.0 is maintained in the private clean-history repository
-https://github.com/gfnarvaezc/HydroBC, pending public-release approval.
+HydroBC 0.16.0 is maintained in the public clean-history repository
+https://github.com/gfnarvaezc/HydroBC under the MIT software license.
 The original research repository remains private. The source includes the
 recovered final spatial MPEM and LOYO procedures and V28 recovery/QC tools.
 
