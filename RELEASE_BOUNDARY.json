@@ -10,5 +10,8 @@
   "publication_repository": "https://github.com/gfnarvaezc/HydroBC",
   "visibility": "PRIVATE_PENDING_CODE_RIGHTS_GATE",
   "automatic_workflow_triggers": false,
-  "new_recovered_code_publication_review_pending": true
+  "new_recovered_code_publication_review_pending": true,
+  "owner_code_rights_asserted_20261210": true,
+  "owner_no_institutional_code_restrictions_asserted_20261210": true,
+  "existing_mit_publication_confirmation_pending": true
 }

@@ -276,5 +276,18 @@
       "release_decision": "INCLUDE_IN_PRIVATE_CLEAN_CANDIDATE_PUBLIC_VISIBILITY_GATED"
     }
   ],
-  "limitation": "Automated absence of contrary notices is not proof against employer or third-party ownership; repository remains private pending explicit institutional/third-party clearance decision"
+  "limitation": "Automated absence of contrary notices is not proof against employer or third-party ownership; repository remains private pending explicit institutional/third-party clearance decision",
+  "owner_confirmation_20261210": {
+    "date": "2026-12-10",
+    "scope": "HydroBC source code, including recovered scientific workflows in the validated snapshot",
+    "validated_code_commit": "704bf1655aeb657f5b9bfa082e60531f77b0cd96",
+    "owner_declares_code_ownership": true,
+    "owner_declares_no_institutional_publication_restrictions": true,
+    "owner_declaration_basis": "Owner states the repository contains code only and no sensitive hindcast or observation data.",
+    "evidence": "Direct owner confirmation in publication-preparation conversation, 2026-12-10",
+    "independently_certified": false,
+    "existing_repository_license": "MIT",
+    "explicit_confirmation_to_publish_under_existing_mit": "PENDING",
+    "data_and_model_rights_separate": true
+  }
 }
